@@ -1,0 +1,238 @@
+{
+  "profile": "data-package",
+  "name": "buddhism-data",
+  "title": "Xianmi Library Buddhist Texts & Transmission Database (Public Snapshots)",
+  "description": "Versioned JSON snapshots and Draft 2020-12 JSON Schemas for the Xianmi Library Buddhist Texts & Transmission Database (Core, Texts, History, Chronology, Periods, and Atlas Backbone).",
+  "version": "0.3.0",
+  "created": "2026-12-29",
+  "homepage": "https://www.xianmi.co/buddhism/",
+  "id": "https://github.com/xianmi-lib/buddhism-data",
+  "keywords": [
+    "buddhism",
+    "buddhist-studies",
+    "digital-humanities",
+    "taisho-canon",
+    "pali-canon",
+    "tibetan-canon",
+    "historical-geography",
+    "knowledge-graph",
+    "json-schema",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Xianmi Library",
+      "path": "https://www.xianmi.co/",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CBETA Chinese Electronic Tripitaka",
+      "path": "https://www.cbeta.org/"
+    },
+    {
+      "title": "SuttaCentral Pāli Tipiṭaka & Parallels",
+      "path": "https://suttacentral.net/"
+    },
+    {
+      "title": "Buddhist Digital Resource Center (BDRC)",
+      "path": "https://www.bdrc.io/"
+    },
+    {
+      "title": "DILA Mahāvyutpatti (CC BY-NC-SA 4.0 subset)",
+      "path": "https://www.dila.edu.tw/"
+    },
+    {
+      "title": "SAT Daizōkyō Text Database",
+      "path": "https://21dzk.l.u-tokyo.ac.jp/SAT/"
+    },
+    {
+      "title": "Wikidata",
+      "path": "https://www.wikidata.org/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "core",
+      "path": "data/core-v0.1.json",
+      "title": "Core Entities (Persons, Places, Sources)",
+      "description": "4,443 historical/textual persons (4,258 active, 185 tombstoned), 162 places, and 304 bibliographic sources.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2552134,
+      "hash": "sha256:ac65d28a540b403a509d19f6ac5a6ff5fce3e1bf9ddfd52c910cf6f7750f5461",
+      "jsonSchema": "data/schema-core-v0.1.json"
+    },
+    {
+      "name": "texts",
+      "path": "data/texts-v0.1.json",
+      "title": "Texts Profile (Five-Canon Catalogue, Parallels, Terms)",
+      "description": "16,017 works across Taishō, Manji Xuzang, Pāli Tipiṭaka, Derge Kangyur, and Derge Tengyur; 3,442 cross-canon parallels; 5,030 multilingual terms (4,967 with CBETA earliest attestations; 628 Tibetan Wylie entries tagged S-DILA-MVP under CC BY-NC-SA 4.0).",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 26400486,
+      "hash": "sha256:5ad63c0784115ab7d478aeaaf80dbc3c5c46ee74e175d2852f8334841cff5e1d",
+      "jsonSchema": "data/schema-texts-v0.1.json",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International (default for all records and fields except S-DILA-MVP Tibetan Wylie)",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "name": "CC-BY-NC-SA-4.0",
+          "title": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (applies strictly to languages.tibetan_wylie on the 628 terms whose provenance.source_ids includes S-DILA-MVP)",
+          "path": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "name": "history",
+      "path": "data/history-v0.1.json",
+      "title": "History Profile (Traditions, Events, Relations, Assertions)",
+      "description": "96 Buddhist traditions/schools, 8,945 historical/textual events, 1,860 lineage/school relations, and 11,077 provenance assertions.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 15459573,
+      "hash": "sha256:e7dc660794292f6031f061494d0dbddefb7b65f3650ef46f25f49091f32d1805",
+      "jsonSchema": "data/schema-history-v0.1.json"
+    },
+    {
+      "name": "chronology",
+      "path": "data/chronology-v0.1.json",
+      "title": "Chronology Base (Chinese Reign Eras, BE, Rabjung)",
+      "description": "1,315 Chinese reign-era mappings, 3 Buddhist Era conventions, and 2 Tibetan Rabjung sexagenary cycles.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1270348,
+      "hash": "sha256:733b9be058f8fb7369afa78a42c0fe02d5735a77278bb126da85d1e67f97c1c2",
+      "jsonSchema": "data/schema-chronology-v0.1.json"
+    },
+    {
+      "name": "periods",
+      "path": "data/periods-v0.1.json",
+      "title": "Regional Historical Periods Reference Table",
+      "description": "91 standardized historical periods across East Asia, South Asia, Tibet, Central Asia, and Southeast Asia.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 26834,
+      "hash": "sha256:c3104fc4491eb1cfc985ceb05a95a8a13d7dadced9a5f24582229e6e1210c355",
+      "jsonSchema": "data/schema-periods-v0.1.json"
+    },
+    {
+      "name": "backbone",
+      "path": "data/backbone-v0.2.json",
+      "title": "Atlas Backbone (Curated Transmission Routes & Witnesses)",
+      "description": "68 curated core texts, 72 text versions, 6 manuscript witnesses, and 100 transmission events.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 475499,
+      "hash": "sha256:452ff1e84a9c608f19a557efb536a21f012613985dc3d3e36a40641bf86192ae",
+      "jsonSchema": "data/schema-atlas-v0.1.json"
+    },
+    {
+      "name": "samples-atlas",
+      "path": "data/samples-v0.1.json",
+      "title": "Atlas Sample Cases",
+      "description": "73 annotated scholarly sample cases linked to backbone works and transmission events.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 64035,
+      "hash": "sha256:0adcb7428b0c757054c337b29015bf32e6ddca5ac6af828477c8494aa66abe1b",
+      "jsonSchema": "data/schema-atlas-v0.1.json"
+    },
+    {
+      "name": "samples-texts",
+      "path": "data/samples-texts-v0.1.json",
+      "title": "Texts Profile Sample Fixture",
+      "description": "Minimal valid Texts Profile example fixture conforming to schema-texts-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 10483,
+      "hash": "sha256:7a56b7a4b697f4681d457a651e2040b0e103cd995a814ce69210ebdff741552d",
+      "jsonSchema": "data/schema-texts-v0.1.json"
+    },
+    {
+      "name": "schema-core",
+      "path": "data/schema-core-v0.1.json",
+      "title": "JSON Schema: Core Profile (Draft 2020-12)",
+      "description": "JSON Schema Draft 2020-12 definition for core-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/schema+json",
+      "encoding": "utf-8",
+      "bytes": 9138,
+      "hash": "sha256:c3fd7ccfd7aa5e5617539cf3435cbb648e07d298430df2aeee2a61b66b043fe5"
+    },
+    {
+      "name": "schema-texts",
+      "path": "data/schema-texts-v0.1.json",
+      "title": "JSON Schema: Texts Profile (Draft 2020-12)",
+      "description": "JSON Schema Draft 2020-12 definition for texts-v0.1.json and samples-texts-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/schema+json",
+      "encoding": "utf-8",
+      "bytes": 10765,
+      "hash": "sha256:40b0dbddc40343a7e11258743c01639453d75758eb89f8ddbc38908675858efe"
+    },
+    {
+      "name": "schema-history",
+      "path": "data/schema-history-v0.1.json",
+      "title": "JSON Schema: History Profile (Draft 2020-12)",
+      "description": "JSON Schema Draft 2020-12 definition for history-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/schema+json",
+      "encoding": "utf-8",
+      "bytes": 11766,
+      "hash": "sha256:d54fd24f78a3b0a52757a93ac1a6c0429eb3f4bda87291920faac71f32d93fd2"
+    },
+    {
+      "name": "schema-chronology",
+      "path": "data/schema-chronology-v0.1.json",
+      "title": "JSON Schema: Chronology Base (Draft 2020-12)",
+      "description": "JSON Schema Draft 2020-12 definition for chronology-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/schema+json",
+      "encoding": "utf-8",
+      "bytes": 6078,
+      "hash": "sha256:ff51c3880a12261e091be6faf4991b859b5da1fec84592350c5ab06d94c3fc68"
+    },
+    {
+      "name": "schema-periods",
+      "path": "data/schema-periods-v0.1.json",
+      "title": "JSON Schema: Periods Reference Table (Draft 2020-12)",
+      "description": "JSON Schema Draft 2020-12 definition for periods-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/schema+json",
+      "encoding": "utf-8",
+      "bytes": 1537,
+      "hash": "sha256:169be29b839a7f105515142ab61cec6c58567f12bdccd991e4a4de9f30b0b314"
+    },
+    {
+      "name": "schema-atlas",
+      "path": "data/schema-atlas-v0.1.json",
+      "title": "JSON Schema: Atlas Profile (Draft 2020-12)",
+      "description": "JSON Schema Draft 2020-12 definition for backbone-v0.2.json and samples-v0.1.json.",
+      "format": "json",
+      "mediatype": "application/schema+json",
+      "encoding": "utf-8",
+      "bytes": 10134,
+      "hash": "sha256:1537d71a441f01effeb7d97f70acd776ab2dcf03e7aa451447053f100b90bd06"
+    }
+  ]
+}

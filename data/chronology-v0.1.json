@@ -47498,11 +47498,11 @@
    }
   }
  ],
- "generated_by": "python3 tools/chronology/import_acquisition.py",
+ "generated_by": "chronology-builder v0.1",
  "generated_from": [
-  "acquisition/chronology/era-names-zh.jsonl",
-  "acquisition/chronology/be-conversion.jsonl",
-  "acquisition/chronology/rab-byung.jsonl"
+  "era-names-zh.jsonl",
+  "be-conversion.jsonl",
+  "rab-byung.jsonl"
  ],
  "rab_byung_rules": [
   {

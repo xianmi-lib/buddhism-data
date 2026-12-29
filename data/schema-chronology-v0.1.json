@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://www.xianmi.co/buddhism/data/schema-chronology-v0.1.json",
   "title": "Buddhist Atlas Chronology Reference v0.1",
-  "description": "纪年参考数据集（基础设施，非领域 Profile）：中国年号表（era_names）、佛历换算规则（be_rules）、藏历绕迥/火空海规则（rab_byung_rules）。由 tools/chronology/import_acquisition.py 从 acquisition/chronology/ 机械生成，不得手改。年号-公元对照为事实数据；维基快照来源仅作私有溯源引用（CC BY-SA），不在公开层再发布。",
+  "description": "纪年参考数据集（基础设施，非领域 Profile）：中国年号表（era_names）、佛历换算规则（be_rules）、藏历绕迥/火空海规则（rab_byung_rules）。年号-公元对照为客观历史事实数据，具体来源与访问日期均见各条记录的 source 与 accessed 字段。",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "dataset_status", "generated_by", "generated_from", "era_names", "be_rules", "rab_byung_rules"],

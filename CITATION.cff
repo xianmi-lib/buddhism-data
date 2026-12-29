@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, publications, or software, please cite it using the metadata below. Note that the 628-entry DILA Mahāvyutpatti Tibetan Wylie terminology subset (provenance.source_ids containing S-DILA-MVP) carries CC BY-NC-SA 4.0; see NOTICE."
+type: dataset
+title: "buddhism-data: Xianmi Library Buddhist Texts & Transmission Database (Public Snapshots)"
+version: "0.3.0"
+date-released: "2026-12-29"
+license: "CC-BY-4.0"
+url: "https://www.xianmi.co/buddhism/"
+repository-code: "https://github.com/xianmi-lib/buddhism-data"
+authors:
+  - name: "Xianmi Library"
+    website: "https://www.xianmi.co/"
+keywords:
+  - buddhism
+  - buddhist-studies
+  - digital-humanities
+  - taisho-canon
+  - pali-canon
+  - tibetan-canon
+  - historical-geography
+  - knowledge-graph
+  - json-schema
+  - open-data
+abstract: >-
+  Versioned JSON data snapshots and Draft 2020-12 JSON Schemas for the Xianmi
+  Library Buddhist Texts & Transmission Atlas. Covers 4,443 persons (4,258 active,
+  185 tombstoned), 162 places, 304 bibliographic sources, 16,017 canon catalogue
+  entries across five Buddhist canons (Taishō, Manji Xuzang, Pāli Tipiṭaka,
+  Derge Kangyur, Derge Tengyur), 3,442 cross-canon parallels, 5,030 multilingual
+  terms (4,967 with CBETA earliest textual attestations), 96 historical traditions,
+  8,945 historical/transmission events, 1,860 lineage/school relations, 1,315
+  Chinese reign eras, and 91 regional historical periods, all backed by explicit
+  provenance assertions.

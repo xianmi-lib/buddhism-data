@@ -1,5 +1,5 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$schema": "https://www.xianmi.co/buddhism/data/schema-periods-v0.1.json",
   "version": "0.1",
   "description": "佛教文献与传播历史时期与朝代参照表",
   "periods": [
@@ -351,6 +351,18 @@
       "is_umbrella": false,
       "aliases": [],
       "source_note": "DYNASTY_CE 通行纪年（937–975年）"
+    },
+    {
+      "id": "PERIOD-CN-WUYUE",
+      "period_label": "吳越",
+      "region": "china",
+      "start_year": 907,
+      "end_year": 978,
+      "is_umbrella": false,
+      "aliases": [
+        "吳越國"
+      ],
+      "source_note": "五代十國吳越國通行紀年（錢鏐 907 年受封吳越王至 978 年納土歸宋）"
     },
     {
       "id": "PERIOD-CN-HOUZHOU",
