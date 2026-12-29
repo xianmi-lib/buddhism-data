@@ -1,5 +1,7 @@
 # buddhism-data — 显密文库佛教数据库（公开发布快照）
 
+**语言 / Language**：简体中文 | [English](README.en.md)
+
 [显密文库](https://www.xianmi.co/buddhism/) 佛教文献与传播时空数据库的公开数据仓：发布**版本化数据快照**（数据 + JSON Schema + 许可），供研究、引用与社区协作。页面在线浏览与数据下载见站点 `/buddhism/` 板块；本仓管版本化、可发现性与协作入口。
 
 ## 数据包（`data/`）
@@ -54,3 +56,7 @@
     - `periods-v0.1.json`：**新增**，90 条区域历史时期参照表（人物 `active_period` 的共用基座；无独立 JSON Schema，由发布管线参照表校验，`activePeriod` 定义住 `schema-core`）
     - 其余 8 个文件（backbone / chronology / samples×2 / schema-atlas / schema-chronology / schema-history / schema-texts）与 v0.1 逐字节相同
 - **v0.1（2026-11-03）**：首发快照（Core/Texts/History/Chronology 四包 + 5 份 Schema + backbone/samples）。
+
+## English Summary
+
+**buddhism-data** publishes versioned JSON data snapshots and JSON Schemas for the [Xianmi Library Buddhist Texts & Transmission Atlas](https://www.xianmi.co/buddhism/) ([English Overview](https://www.xianmi.co/en/)). The v0.2 snapshot covers 4,397 persons, 16,017 canon entries across five canons (Taisho, Manji Xuzang, Pali, Kangyur, Tengyur), 3,442 cross-canon parallels, 5,030 multilingual terms, 160 places, 96 traditions, and 1,315 chronology eras, all with source-backed provenance assertions. Licensed overall under [CC BY 4.0](LICENSE), with the 628-entry DILA Tibetan Wylie terminology subset (`S-DILA-MVP`) licensed under CC BY-NC-SA 4.0. See [README.en.md](README.en.md) for full English documentation.
